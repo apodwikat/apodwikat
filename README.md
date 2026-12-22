@@ -8,7 +8,7 @@
 - 🎓 **Computer Engineer** (BSc, Istanbul Aydın University, taught in English) · studied and worked in Italy, Hungary, Türkiye and Palestine
 - 🔬 **Research Data Engineer** at the [University of Trento](https://www.unitn.it/en) (Department of Information Engineering and Computer Science): data pipelines, event streaming and research data infrastructure
 - 📄 **2.5 years of research**: machine learning for climate prediction (NATO SPS Cube4EnvSec project), a first-author ISPRS paper and a first-author book chapter
-- 🌍 Research collaboration with the **Max Planck Institute for Human Development** on education in conflict settings
+- 🌍 Research collaboration on education in conflict settings
 - 💡 *Interests:* Machine Learning · Data Engineering · Computer Vision · EdTech · AI for social impact
 
 ---
