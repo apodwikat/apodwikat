@@ -1,13 +1,12 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&pause=1000&color=2F80ED&center=true&vCenter=true&width=850&height=70&lines=Hi+there+👋+I'm+Abdallah+Dwikat;Research+Data+Engineer+%7C+University+of+Trento;AI+%26+EdTech+Founder+%7C+Tawjihi+Mobile;Turning+AI+into+reliable+products+with+social+impact" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&pause=1000&color=2F80ED&center=true&vCenter=true&width=850&height=70&lines=Hi+there+👋+I'm+Abdallah+Dwikat;Research+Data+Engineer+at+the+University+of+Trento;Machine+Learning+%7C+Data+Engineering+%7C+Computer+Vision;Turning+AI+into+reliable+products+with+social+impact" alt="Typing SVG">
 </p>
 
 ---
 
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 - 🎓 **Computer Engineer** (BSc, Istanbul Aydın University, taught in English) · studied and worked in Italy, Hungary, Türkiye and Palestine
-- 🔬 **Research Data Engineer** at the [Knowdive AI Research Group](https://knowdive.disi.unitn.it/), University of Trento (DISI): data pipelines, event streaming and research data infrastructure
-- 🚀 **Founder & CTO of Tawjihi Mobile**: AI-powered exam preparation for 41,000+ Palestinian students, with free access for 5,000+ students in Gaza
+- 🔬 **Research Data Engineer** at the [University of Trento](https://www.unitn.it/en) (Department of Information Engineering and Computer Science): data pipelines, event streaming and research data infrastructure
 - 📄 **2.5 years of research**: machine learning for climate prediction (NATO SPS Cube4EnvSec project), a first-author ISPRS paper and a first-author book chapter
 - 🌍 Research collaboration with the **Max Planck Institute for Human Development** on education in conflict settings
 - 💡 *Interests:* Machine Learning · Data Engineering · Computer Vision · EdTech · AI for social impact
@@ -19,7 +18,6 @@
 |---|---|
 | 🦷 [Dental Anomaly Detection](https://github.com/apodwikat/Dental_Anomaly_Detection_GraduationProject) | Graduation thesis (grade AA): YOLOv8 on 1,000 X-ray images from the IAU Dentistry Faculty Hospital, 95.5% accuracy · [demo video](https://www.youtube.com/watch?v=PYuZb9jp9QM) |
 | 🛒 [Order@](https://orderat.site/) | Bilingual (EN/AR), AI-powered order-management platform for small businesses (React, TypeScript, Supabase), used by 5 business clients |
-| 🎓 Tawjihi Mobile | iOS, Android and web platform with AI explanations and automatic grading for the Palestinian national exam |
 
 ### 📚 Publications
 - **Enhancing Climate Variable Prediction through Wavelet–Machine Learning Integration and Remote Sensing Data**, *ISPRS Archives* XLVIII-4/W18-2025, 2026 (first author)
